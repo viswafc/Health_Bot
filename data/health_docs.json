@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dengue-symptoms",
+    "text": "Dengue Fever: Dengue is a mosquito-borne viral infection causing a severe flu-like illness. Symptoms typically begin 4-10 days after infection and include high fever (40°C/104°F), severe headache, pain behind the eyes, muscle and joint pain, nausea, vomiting, swollen glands, and rash. Warning signs of severe dengue include severe abdominal pain, persistent vomiting, rapid breathing, bleeding gums or nose, fatigue, restlessness, and blood in vomit or stool. Severe dengue is a medical emergency requiring immediate hospitalization.",
+    "source": "WHO Fact Sheet – Dengue and Severe Dengue (2024)"
+  },
+  {
+    "id": "dengue-prevention",
+    "text": "Dengue Prevention: The primary method of controlling dengue is combating mosquitoes. Preventive measures include eliminating standing water where Aedes mosquitoes breed (flower pots, old tires, water containers), using mosquito repellents containing DEET or picaridin, wearing long-sleeved shirts and long pants, using window screens and bed nets, and applying larvicides to water storage containers. The Dengvaxia vaccine is available in some countries for individuals aged 9-45 who have had prior dengue infection.",
+    "source": "WHO Fact Sheet – Dengue and Severe Dengue (2024)"
+  },
+  {
+    "id": "covid19-guidelines",
+    "text": "COVID-19 Basic Guidelines: COVID-19 is caused by the SARS-CoV-2 virus. Key preventive measures include staying up to date with vaccinations, wearing well-fitting masks in crowded indoor spaces, maintaining physical distance of at least 1 meter from others, washing hands frequently with soap and water for at least 20 seconds or using alcohol-based hand sanitizer, covering coughs and sneezes with a bent elbow or tissue, ensuring good ventilation in indoor spaces, and staying home when feeling unwell. Common symptoms include fever, cough, fatigue, loss of taste or smell, sore throat, headache, and body aches.",
+    "source": "CDC – COVID-19 Prevention Guidelines (2024)"
+  },
+  {
+    "id": "vitamin-c-rda",
+    "text": "Vitamin C (Ascorbic Acid) Recommended Daily Allowance: The RDA for Vitamin C is 90 mg/day for adult men and 75 mg/day for adult women. Smokers need an additional 35 mg/day. Pregnant women need 85 mg/day, and breastfeeding women need 120 mg/day. Children aged 1-3 need 15 mg, 4-8 need 25 mg, 9-13 need 45 mg, and teens 14-18 need 65-75 mg. The upper tolerable intake is 2,000 mg/day for adults. Excellent food sources include citrus fruits, strawberries, bell peppers, broccoli, Brussels sprouts, tomatoes, and potatoes. Vitamin C deficiency causes scurvy, characterized by fatigue, swollen gums, joint pain, and poor wound healing.",
+    "source": "NIH Office of Dietary Supplements – Vitamin C Fact Sheet (2024)"
+  },
+  {
+    "id": "handwashing-steps",
+    "text": "WHO Recommended Handwashing Steps: Proper hand hygiene is one of the most effective ways to prevent infections. Follow these steps: (1) Wet hands with clean running water. (2) Apply enough soap to cover all hand surfaces. (3) Rub hands palm to palm. (4) Rub the back of each hand with the other palm with interlaced fingers. (5) Rub palm to palm with fingers interlaced. (6) Rub the backs of fingers to opposing palms with fingers interlocked. (7) Rotationally rub each thumb clasped in the opposite hand. (8) Rub tips of fingers in the opposite palm rotationally. (9) Rinse hands with clean running water. (10) Dry hands thoroughly with a single-use towel. (11) Use the towel to turn off the faucet. The entire process should take 40-60 seconds.",
+    "source": "WHO – Hand Hygiene: Why, How & When (2023)"
+  },
+  {
+    "id": "malaria-early-signs",
+    "text": "Malaria Early Signs and Symptoms: Malaria is a life-threatening disease caused by Plasmodium parasites transmitted through the bites of infected Anopheles mosquitoes. Symptoms typically appear 10-15 days after the infective mosquito bite. Early signs include fever, chills, and sweating (often in cycles), headache, nausea and vomiting, muscle pain and fatigue, and general malaise. In severe cases, symptoms may progress to severe anemia, respiratory distress, cerebral malaria (confusion, seizures, coma), organ failure, and abnormal bleeding. Early diagnosis and treatment within 24 hours of symptom onset is critical to prevent severe illness and death. Prevention includes sleeping under insecticide-treated mosquito nets, indoor residual spraying, and antimalarial prophylaxis for travelers.",
+    "source": "WHO Fact Sheet – Malaria (2024)"
+  },
+  {
+    "id": "heatstroke-first-aid",
+    "text": "Heatstroke First Aid: Heatstroke is a medical emergency where the body temperature rises above 40°C (104°F) and the body's cooling mechanisms fail. Signs include high body temperature, altered mental state (confusion, agitation, slurred speech), hot and dry skin (or profuse sweating), nausea and vomiting, rapid heartbeat, and headache. First aid steps: (1) Call emergency services immediately. (2) Move the person to a cool, shaded area. (3) Remove excess clothing. (4) Cool the person rapidly using any available method: immerse in cold water bath, apply ice packs to the neck, armpits, and groin, spray with cool water while fanning. (5) Do NOT give fluids if the person is unconscious. (6) Monitor body temperature and continue cooling until it drops below 38.9°C (102°F). (7) Place the person in recovery position if unconscious.",
+    "source": "CDC – Warning Signs and Symptoms of Heat-Related Illness (2024)"
+  },
+  {
+    "id": "immunization-schedule",
+    "text": "Childhood Immunization Schedule (Generic WHO Recommendations): Birth: BCG, Hepatitis B (first dose), OPV (zero dose). 6 weeks: DTP-HepB-Hib (first dose), OPV (first dose), Pneumococcal (first dose), Rotavirus (first dose). 10 weeks: DTP-HepB-Hib (second dose), OPV (second dose), Pneumococcal (second dose), Rotavirus (second dose). 14 weeks: DTP-HepB-Hib (third dose), OPV (third dose), IPV (first dose), Pneumococcal (third dose). 6 months: Vitamin A supplementation. 9 months: Measles-Rubella (first dose), Yellow Fever (in endemic areas). 15-18 months: DTP booster, Measles-Rubella (second dose). Catch-up immunization is available for missed doses. Consult your local health authority for country-specific schedules.",
+    "source": "WHO – Recommended Routine Immunizations for Children (2024)"
+  },
+  {
+    "id": "hypertension-lifestyle",
+    "text": "Hypertension (High Blood Pressure) Lifestyle Advice: Normal blood pressure is below 120/80 mmHg. Hypertension is diagnosed at 140/90 mmHg or above. Lifestyle modifications that help control blood pressure include: (1) Reduce sodium intake to less than 2,000 mg/day (about 5g of salt). (2) Eat a balanced diet rich in fruits, vegetables, whole grains, and low-fat dairy (DASH diet). (3) Maintain a healthy body weight (BMI 18.5-24.9). (4) Exercise regularly – aim for at least 150 minutes of moderate-intensity aerobic activity per week. (5) Limit alcohol consumption to no more than 2 drinks/day for men and 1 drink/day for women. (6) Quit smoking. (7) Manage stress through relaxation techniques. (8) Monitor blood pressure regularly at home. (9) Take prescribed medications as directed. Uncontrolled hypertension increases risk of heart attack, stroke, kidney disease, and vision loss.",
+    "source": "WHO – Hypertension Key Facts and Management (2024)"
+  },
+  {
+    "id": "diabetes-foot-care",
+    "text": "Diabetes Foot Care Guidelines: People with diabetes are at higher risk for foot complications due to nerve damage (neuropathy) and poor circulation. Daily foot care recommendations: (1) Inspect feet daily for cuts, blisters, redness, swelling, or nail problems. Use a mirror to check soles. (2) Wash feet daily in lukewarm (not hot) water. Do not soak feet. (3) Dry feet thoroughly, especially between toes. (4) Moisturize feet to prevent cracking, but avoid applying lotion between toes. (5) Trim toenails straight across and file edges gently. (6) Never walk barefoot, even indoors. (7) Wear well-fitting shoes and clean, dry socks. (8) Avoid crossing legs for extended periods. (9) Wiggle toes and move ankles to improve circulation. (10) Have a comprehensive foot exam by a healthcare provider at least once a year. Seek immediate medical attention for any wounds that do not heal within a few days.",
+    "source": "ADA – Foot Care for People with Diabetes (2024)"
+  },
+  {
+    "id": "mental-health-crisis",
+    "text": "Mental Health Crisis Resources: If you or someone you know is in a mental health crisis or experiencing suicidal thoughts, help is available. Emergency contacts: United States: 988 Suicide and Crisis Lifeline – call or text 988 (available 24/7). Crisis Text Line – text HOME to 741741. United Kingdom: Samaritans – call 116 123 (free, 24/7). India: iCall – 9152987821, Vandrevala Foundation – 1860-2662-345 (24/7). International: Befrienders Worldwide – www.befrienders.org for local helplines. General advice: Listen without judgment, stay with the person, help them connect to professional support, remove access to means of harm if possible, and follow up with them. Mental health conditions are treatable, and recovery is possible with proper support.",
+    "source": "WHO – Mental Health and Suicide Prevention (2024)"
+  },
+  {
+    "id": "oral-rehydration",
+    "text": "Oral Rehydration Therapy (ORT): Diarrheal diseases are a leading cause of death in children under 5. Oral Rehydration Solution (ORS) is the most effective treatment for dehydration caused by diarrhea. WHO/UNICEF recommended ORS formula: Mix in 1 liter of clean water: 2.6 g sodium chloride (salt), 2.9 g trisodium citrate, 1.5 g potassium chloride, 13.5 g glucose. Simplified home recipe: 6 level teaspoons of sugar and half a level teaspoon of salt dissolved in 1 liter of clean water. Administration: Give small, frequent sips. For children under 2: 50-100 mL after each loose stool. For children 2-9: 100-200 mL after each loose stool. For older children and adults: as much as wanted. Continue feeding during treatment. Seek medical help if diarrhea persists beyond 3 days or if signs of severe dehydration appear.",
+    "source": "WHO – Oral Rehydration Salts: Production and Guidelines (2024)"
+  }
+]
