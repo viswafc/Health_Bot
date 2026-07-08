@@ -84,6 +84,23 @@ export async function POST(request: NextRequest) {
       englishQuery = await translateText(trimmedQuery, language, "en");
     }
 
+    // ── Step 1.5: Quick Greetings Check ─────────────
+    const lowerQuery = englishQuery.toLowerCase().replace(/[^a-z\s]/g, "").trim();
+    const greetings = ["hi", "hello", "hey", "good morning", "good afternoon", "good evening"];
+    const thanks = ["thanks", "thank you", "ok thanks", "okay thanks", "thanks a lot", "ok", "okay", "alright", "got it"];
+    
+    if (greetings.includes(lowerQuery)) {
+      let answer = "Hello! I am your Public Health Assistant. How can I help you today?";
+      if (language !== "en") answer = await translateText(answer, "en", language);
+      return NextResponse.json({ answer, sources: [], cached: false, safetyBlocked: false, latency: Date.now() - startTime });
+    }
+    
+    if (thanks.includes(lowerQuery)) {
+      let answer = "You're very welcome! If you have any other questions about health, diseases, or prevention, feel free to ask.";
+      if (language !== "en") answer = await translateText(answer, "en", language);
+      return NextResponse.json({ answer, sources: [], cached: false, safetyBlocked: false, latency: Date.now() - startTime });
+    }
+
     // ── Step 2: Safety Filter ───────────────────────
     const safetyResult = checkInputSafety(englishQuery);
     if (safetyResult.blocked) {
@@ -232,6 +249,12 @@ function formatFallbackAnswer(
   }
 
   const topResult = results[0];
+  
+  // If the similarity score is too low, it's likely chit-chat or unrelated
+  if (topResult.score < 0.25) {
+    return "I am a public health chatbot. I can answer questions about diseases, symptoms, and prevention, but I might not understand general conversation. How can I help you with your health questions today?";
+  }
+
   let answer = topResult.text;
 
   // Add source citation
